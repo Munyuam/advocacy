@@ -11,6 +11,7 @@ interface Donation {
 interface DonationsApiResponse {
   success: boolean
   donations: Donation[]
+  error?: string
 }
 
 interface TrackDonationProgressProps {
